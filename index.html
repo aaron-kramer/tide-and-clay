@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tide & Clay — Art for Your Space</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav id="nav">
+    <div class="nav-inner">
+      <a href="#" class="logo">Tide &amp; Clay</a>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#shop">Shop</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <button class="cart-btn" id="cart-btn">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+        <span class="cart-count" id="cart-count">0</span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-content">
+      <p class="hero-eyebrow">Handmade in California</p>
+      <h1>Art that<br /><em>feels like home.</em></h1>
+      <p class="hero-sub">Pottery, paintings, and pieces inspired by the Pacific Coast — made to live on your walls, shelves, and tables.</p>
+      <a href="#shop" class="btn-primary">Shop the Collection</a>
+    </div>
+    <div class="hero-visual">
+      <div class="hero-blob blob-1"></div>
+      <div class="hero-blob blob-2"></div>
+      <div class="hero-shapes">
+        <div class="shape-pot"></div>
+        <div class="shape-wave"></div>
+        <div class="shape-circle"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MARQUEE -->
+  <div class="marquee-wrap">
+    <div class="marquee-track">
+      <span>Handthrown Pottery</span><span class="dot">·</span>
+      <span>California Coast</span><span class="dot">·</span>
+      <span>Original Art</span><span class="dot">·</span>
+      <span>Limited Editions</span><span class="dot">·</span>
+      <span>Made with Love</span><span class="dot">·</span>
+      <span>Handthrown Pottery</span><span class="dot">·</span>
+      <span>California Coast</span><span class="dot">·</span>
+      <span>Original Art</span><span class="dot">·</span>
+      <span>Limited Editions</span><span class="dot">·</span>
+      <span>Made with Love</span><span class="dot">·</span>
+    </div>
+  </div>
+
+  <!-- ABOUT -->
+  <section class="about" id="about">
+    <div class="about-inner">
+      <div class="about-text">
+        <p class="section-label">The Story</p>
+        <h2>Born at the water's edge.</h2>
+        <p>Every piece starts with an early morning, a good wave, and hands that can't stop making things. I throw pottery on a wheel in my studio a few blocks from the ocean — mugs, vases, bowls, platters — each one touched by the same salt air that shapes the cliffs down the road.</p>
+        <p>The paintings come from the same place: that feeling after a long session in the water when everything looks a little more golden and slow. I want the stuff in your home to carry that feeling around.</p>
+      </div>
+      <div class="about-mosaic">
+        <div class="mosaic-tile tile-a">
+          <div class="tile-inner tile-ocean"></div>
+        </div>
+        <div class="mosaic-tile tile-b">
+          <div class="tile-inner tile-clay"></div>
+        </div>
+        <div class="mosaic-tile tile-c">
+          <div class="tile-inner tile-sand"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SHOP -->
+  <section class="shop" id="shop">
+    <div class="shop-header">
+      <p class="section-label">The Collection</p>
+      <h2>Shop the Work</h2>
+      <div class="filter-row">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="pottery">Pottery</button>
+        <button class="filter-btn" data-filter="painting">Paintings</button>
+        <button class="filter-btn" data-filter="home">Home Goods</button>
+      </div>
+    </div>
+    <div class="product-grid" id="product-grid"></div>
+  </section>
+
+  <!-- PROCESS -->
+  <section class="process">
+    <div class="process-inner">
+      <p class="section-label">How It's Made</p>
+      <h2>From clay to your shelf.</h2>
+      <div class="steps">
+        <div class="step">
+          <div class="step-num">01</div>
+          <h3>Sourced</h3>
+          <p>Stoneware clay, natural glazes, and pigments — everything starts local.</p>
+        </div>
+        <div class="step">
+          <div class="step-num">02</div>
+          <h3>Thrown</h3>
+          <p>Each pot is hand-centered and pulled on a kick wheel. No two are exactly the same.</p>
+        </div>
+        <div class="step">
+          <div class="step-num">03</div>
+          <h3>Fired</h3>
+          <p>Bisque fired, then glazed, then cone 6 electric fired. The kiln decides the final magic.</p>
+        </div>
+        <div class="step">
+          <div class="step-num">04</div>
+          <h3>Shipped</h3>
+          <p>Wrapped carefully, sent with a handwritten note, right to your door.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact" id="contact">
+    <div class="contact-inner">
+      <div class="contact-text">
+        <p class="section-label">Get In Touch</p>
+        <h2>Custom orders &amp; commissions welcome.</h2>
+        <p>Want a specific glaze, size, or something totally one-of-a-kind? Let's talk. I love doing custom work.</p>
+        <div class="contact-details">
+          <a href="mailto:hello@tideandclay.com">hello@tideandclay.com</a>
+          <div class="socials">
+            <a href="#" class="social-link">Instagram</a>
+            <a href="#" class="social-link">TikTok</a>
+          </div>
+        </div>
+      </div>
+      <form class="contact-form" id="contact-form">
+        <div class="form-row">
+          <input type="text" placeholder="Your name" required />
+          <input type="email" placeholder="Email address" required />
+        </div>
+        <textarea placeholder="Tell me what you have in mind…" rows="5" required></textarea>
+        <button type="submit" class="btn-primary">Send Message</button>
+        <p class="form-success" id="form-success">Message sent! I'll be in touch soon.</p>
+      </form>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-inner">
+      <span class="logo">Tide &amp; Clay</span>
+      <p>Handmade on the California Coast &copy; 2026</p>
+    </div>
+  </footer>
+
+  <!-- CART DRAWER -->
+  <div class="cart-overlay" id="cart-overlay"></div>
+  <aside class="cart-drawer" id="cart-drawer">
+    <div class="cart-header">
+      <h3>Your Cart</h3>
+      <button class="cart-close" id="cart-close">&times;</button>
+    </div>
+    <div class="cart-items" id="cart-items">
+      <p class="cart-empty">Your cart is empty.</p>
+    </div>
+    <div class="cart-footer">
+      <div class="cart-total">
+        <span>Total</span>
+        <span id="cart-total">$0.00</span>
+      </div>
+      <button class="btn-primary full-width" id="checkout-btn">Checkout</button>
+    </div>
+  </aside>
+
+  <script src="app.js"></script>
+</body>
+</html>
